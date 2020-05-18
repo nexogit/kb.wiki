@@ -40,3 +40,5 @@
 
 ### Risorse esterne
 [CODESYS online help](https://help.codesys.com)
+
+[sito neXo](http://www.nexo.me)
