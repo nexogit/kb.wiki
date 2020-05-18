@@ -8,7 +8,7 @@ Un volta creato un progetto per nX3 è possibile, editando il nodo device e sele
 consentono di impostare alcuni funzionamenti del controllore.
 
 
-![parametri](/nX3/img/ParametriNX3.jpg)
+![parametri](nX3/img/ParametriNX3.jpg)
 
 
 **BusSpeed**
@@ -32,7 +32,7 @@ costantemente il corretto funzionamento di hardware e software.
 Editando il nodo device e selezionando la sheet *nX3 CPU I/O Mapping* è possibile verificare che è mappata automaticamente una variabile ti tipo BOOL con nome Watchdog. Se lo si desidera in questa sheet è possibile cambiare nome alla varabile.
 
 
-![watchdog](/nX3/img/Watchdog.jpg)
+![watchdog](nX3/img/Watchdog.jpg)
 
 
 Per attivare il watchdog è sufficiente aggiungere la seguente linea di codice nel task che si ritiene rilevante per l'esecuzione della propria automazione.
@@ -75,15 +75,8 @@ La libreria *nX3CpuSetup* contiene alcune funzioni che permettono di configurare
 
 La funzione *SetEthIPAddress* permette di impostare l'indirizzo IP e la Subnet Mask per entrambe le linee Ethernet.
 
-\begin{figure}[htbp]
 
-	\centering\includegraphics[width=1\textwidth,keepaspectratio]{assets/SetEthIPAddress.jpg}
-
-	\caption{Impostazione indirizzo IP porte ethernet}
-
-	\label{fig:}
-
-\end{figure}
+![setIP](nX3/img/SetEthIPAddress.jpg)
 
 
 Di seguito un esempio di codice che consente di impostare un indirizzo IP fisso e Subnet Mask alla linea **eth0**.
@@ -124,7 +117,7 @@ quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del pro
 La funzione SetWirelessNetwork permette di selezionare la rete WiFi cui ci si vuole connettere, la relativa password, l'indirizzo IP e la Subnet Mask.
 
 
-![wireless](/nX3/img/SetWirelessNetwork.jpg)
+![wireless](nX3/img/SetWirelessNetwork.jpg)
 
 
 ```python
@@ -178,7 +171,7 @@ Le funzioni restituiscono eventuali codici di errore appartenenti alla enumerazi
 
 
 
-![errori](/nX3/img/Errori.jpg)
+![errori](nX3/img/Errori.jpg)
 
 
 ## Accesso remoto
@@ -188,14 +181,14 @@ Grazie al framewrok di comunicazione e ai sewrvizi di connessione realizzati da 
 Una volta effettuata la registrazione del device al server nabto e ottenuti il **DeviceId** e la **Key** sarà possibile utilizzare il function block di seguito per effettuare la connessione. Non serve nessun'altra configurazione.
 
 
-![nabto](/nX3/img/nabto1.png)
+![nabto](nX3/img/nabto1.png)
 
 
 Il tunnel TCP rimane attivo anche se non è presente la boot application di CODESYS. Questo consente di raggiungere e programmare nX3 anche in assenza di applicativo CODESYS.
 
 Qualora si volesse disabilitare la connessione è possibile utilizzare questo functon block.
 
-![nabto](/nX3/img/nabto2.png)
+![nabto](nX3/img/nabto2.png)
 
 
 ## Moduli I/O
@@ -203,12 +196,12 @@ Qualora si volesse disabilitare la connessione è possibile utilizzare questo fu
 Il controllore nX3 dispone di un bus locale che ne consente l'espansione con i moduli di I/O ProCard realizzati da UFG. Questi possono essere inseriti nel progetto selezionando il device nX3, attivando il menu di contesto (tasto destro del mouse). Appare la finestra di inserimento dispositivi dove sotto la voce Miscellaneous sono elencati i moduli supportati.
 
 
-![local I/O](/nX3/img/AddDevice.jpg)
+![local I/O](nX3/img/AddDevice.jpg)
 
 
 Ciascun modulo, una volta inserito nel progetto, dispone di un proprio editor dove la sheet nX3CPU I/O mapping permette di assegnare il nome al punto I/O gestito dal modulo stesso secondo lo standard CODESYS.
 
-![local I/O](/nX3/img/IOMapping.jpg)
+![local I/O](nX3/img/IOMapping.jpg)
 
 
 ## Dispositivi di memoria rimovibili.
