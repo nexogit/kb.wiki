@@ -1,4 +1,5 @@
-![logo](main/logo.png)
+<img src="main/logo.png" width="40%"/>
+
 
 ### Welcome to the nexo knowledge base
 
