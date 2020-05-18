@@ -1,4 +1,4 @@
-# Indice
+# Tabel of contents
 [Home](https://github.com/nexogit/kb/wiki)
 
 ### Hardware
@@ -13,14 +13,14 @@
 [Enable RS485 line](https://github.com/nexogit/kb/wiki/software_ENG#enable-rs485-line)<br>
 [Watchdog](https://github.com/nexogit/kb/wiki/software_ENG#watchdog)<br>
 [Ethernet connections](https://github.com/nexogit/kb/wiki/Software_ENG#ethernet-connections)<br>
-[setEthIPAddress](https://github.com/nexogit/kb/wiki/software_ENG#setethipaddress-function)<br>
+[setEthIPAddress](https://github.com/nexogit/kb/wiki/Software_ENG#setethipaddress-function)<br>
 [SetWirelessNetwork](https://github.com/nexogit/kb/wiki/Software_ENG#setwirelessnetwork-function)<br>
 [RemoveWirelessNetwork](https://github.com/nexogit/kb/wiki/Software_ENG#removewirelessnetwork-function)<br>
-[Codici di errore](https://github.com/nexogit/kb/wiki/Software_ENG#error-codes)<br>
-[Accesso remoto](https://github.com/nexogit/kb/wiki/Software_ENG#remote-access)<br>
-[Moduli I/O](https://github.com/nexogit/kb/wiki/Software_ENG#io-modules)<br>
-[Dispositivi di memoria rimovibile](https://github.com/nexogit/kb/wiki/Software_ENG#removable-storage-devices)
+[Erro codes](https://github.com/nexogit/kb/wiki/Software_ENG#error-codes)<br>
+[Remote access](https://github.com/nexogit/kb/wiki/Software_ENG#remote-access)<br>
+[I/O mmodules](https://github.com/nexogit/kb/wiki/Software_ENG#io-modules)<br>
+[Removalbel storage devices](https://github.com/nexogit/kb/wiki/Software_ENG#removable-storage-devices)
 
-### Risorse esterne
+### External resources
 [CODESYS online help](https://help.codesys.com)<br>
 [sito neXo](http://www.nexo.me)

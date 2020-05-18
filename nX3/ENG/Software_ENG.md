@@ -15,11 +15,11 @@ Sets the speed of the communication bus with the local I/O modules. It is set by
 
 ### Enable Can1
 
-Enables the operation of the second CAN line (CAN1 in CODESYS). In default conditions the upper two-pin connector identified with 1 and 2 (see [Connections](https://github.com/nexogit/kb/wiki/hardware#collegamenti)) is not used, putting this parameter TRUE the connector is connected to the second CAN line (CAN1 in CODESYS).
+Enables the operation of the second CAN line (CAN1 in CODESYS). In default conditions the upper two-pin connector identified with 1 and 2 (see [Connections](https://github.com/nexogit/kb/wiki/Hardware_ENG#connections)) is not used, putting this parameter TRUE the connector is connected to the second CAN line (CAN1 in CODESYS).
 
 ### Enable RS485 line
 
-Enables the operation of the RS485 line. In default conditions the upper two-pin connector identified with 1 and 2 (see [Connections](https://github.com/nexogit/kb/wiki/hardware#collegamenti)) is not used, putting TRUE in this parameter the connector is connected to the RS485. This setting has no effect if the previous one is enabled.
+Enables the operation of the RS485 line. In default conditions the upper two-pin connector identified with 1 and 2 (see [Connections](https://github.com/nexogit/kb/wiki/Hardware_ENG#connections)) is not used, putting TRUE in this parameter the connector is connected to the RS485. This setting has no effect if the previous one is enabled.
 
 ## Watchdog
 
@@ -146,7 +146,7 @@ Error := nX3.RemoveWirelessNetwork ( 'WIFI_SSID' );
 **Caution**
 The function takes a few seconds to carry out the configuration, it is advisable to call it from a task with a lower priority than the one used for automation so as not to block the execution of the main program.
 
-## Error codes.
+## Error codes
 
 The functions return any error codes belonging to the ERROR enumeration contained in the library itself.
 
