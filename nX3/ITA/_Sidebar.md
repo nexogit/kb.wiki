@@ -1,17 +1,12 @@
 # nX3 - Indice
-
 [Home](https://github.com/nexogit/kb/wiki)
 
 ### Hardware
-
-[Collegamenti](https://github.com/nexogit/kb/wiki/hardware#collegamenti)
-
-[Led frontale](https://github.com/nexogit/kb/wiki/hardware#led-frontale)
-
-[Memoria ritentiva](https://github.com/nexogit/kb/wiki/hardware#memoria-ritentiva)
+[Collegamenti](https://github.com/nexogit/kb/wiki/hardware#collegamenti)<br>
+[Led frontale](https://github.com/nexogit/kb/wiki/hardware#led-frontale)<br>
+[Memoria ritentiva](https://github.com/nexogit/kb/wiki/hardware#memoria-ritentiva)<br>
 
 ### Software
-
 [Parametri nX3](https://github.com/nexogit/kb/wiki/software#parametri-nx3)<br>
 [Bus speed](https://github.com/nexogit/kb/wiki/software#busspeed)<br>
 [Enable Can1](https://github.com/nexogit/kb/wiki/software#enable-can1)<br>
