@@ -8,7 +8,7 @@ Un volta creato un progetto per nX3 è possibile, editando il nodo device e sele
 consentono di impostare alcuni funzionamenti del controllore.
 
 
-<div style="text-align:center"><img src="nX3/img/ParametrinX3.jpg" /></div>
+![parametri](/nX3/img/ParametriNX3.jpg)
 
 
 **BusSpeed**
@@ -32,13 +32,15 @@ costantemente il corretto funzionamento di hardware e software.
 Editando il nodo device e selezionando la sheet *nX3 CPU I/O Mapping* è possibile verificare che è mappata automaticamente una variabile ti tipo BOOL con nome Watchdog. Se lo si desidera in questa sheet è possibile cambiare nome alla varabile.
 
 
-<div style="text-align:center"><img src="nX3/img/Watchdog.jpg" /></div>
+![watchdog](/nX3/img/Watchdog.jpg)
 
 
 Per attivare il watchdog è sufficiente aggiungere la seguente linea di codice nel task che si ritiene rilevante per l'esecuzione della propria automazione.
+
 ```python
 WATCHDOG := TRUE;
 ```
+
 Se in seguito ad un guasto o un errore nel software dell'applicazione la linea contenente il codice non è più eseguita il rele di watchdog si apre.
 
 
@@ -122,36 +124,26 @@ quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del pro
 La funzione SetWirelessNetwork permette di selezionare la rete WiFi cui ci si vuole connettere, la relativa password, l'indirizzo IP e la Subnet Mask.
 
 
-
-\begin{figure}[htbp]
-
-	\centering\includegraphics[width=1\textwidth,keepaspectratio]{assets/SetWirelessNetwork.jpg}
-
-	\caption{Set Wireless Network}
-
-	\label{fig:}
-
-\end{figure}
+![wireless](/nX3/img/SetWirelessNetwork.jpg)
 
 
-
-
-Per assegnare le rete è possibile utilizzare questo esempio di codice.
-\begin{lstlisting}
+```python
 VAR
 Error: nX3.ERROR;
-END\_VAR
-Error := nX3. SetWirelessNetwork ( \'NomeReteWIFI\', \'PasswordWiFI\',192, 168, 10, 123, 255, 255, 255, 255 );
-\end{lstlisting}
+END_VAR
+Error := nX3. SetWirelessNetwork ( 'NomeReteWIFI', 'PasswordWiFI',192, 168, 10, 123, 255, 255, 255, 255 );
+```
+
 
 Qualora si desideri impostare la linea con indirizzo assegnato tramite DHCP è possibile utilizzare questo esempio di codice.
-\begin{lstlisting}
+
+```python
+
 VAR
 Error: nX3.ERROR;
-END\_VAR
-Error := nX3. SetWirelessNetwork ( \'NomeReteWIFI\', \'PasswordWiFI\',0, 0, 0, 0, 0, 0, 0, 0 );
-\end{lstlisting}
-
+END_VAR
+Error := nX3. SetWirelessNetwork ( 'NomeReteWIFI', 'PasswordWiFI',0, 0, 0, 0, 0, 0, 0, 0 );
+```
 
 **Attenzione**
 La funzione impiega qualche secondo per effettuare la configurazione, è opportuno chiamarla da un task con priorità più bassa di
@@ -164,25 +156,17 @@ quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del pro
 
 La funzione *RemoveWirelessNetwork* consente di dissociare il dispositivo dalla rete WiFi precedentemente selezionata.
 
-
-\begin{figure}[htbp]
-
-	\centering\includegraphics[width=1\textwidth,keepaspectratio]{assets/RemoveWirelessNwtwork.jpg}
-
-	\caption{Remove Wireless Network}
-
-	\label{fig:}
-
-\end{figure}
+![RemoveWireles](/nX3/img/RemoveWirelessNwtwork.jpg)
 
 
 
-Per rimuovere le rete è possibile utilizzare questo esempio di codice.
-\begin{lstlisting}VAR
+
+
+```python
 Error: nX3.ERROR;
-END\_VAR
-Error := nX3. RemoveWirelessNetwork ( \'NomeReteWIFI\' );
-\end{lstlisting}
+END_VAR
+Error := nX3.RemoveWirelessNetwork ( 'NomeReteWIFI' );
+```
 
 **Attenzione**
 La funzione impiega qualche secondo per effettuare la configurazione, è opportuno chiamarla da un task con priorità più bassa di
@@ -194,51 +178,24 @@ Le funzioni restituiscono eventuali codici di errore appartenenti alla enumerazi
 
 
 
-\begin{figure}[htbp]
+![errori](/nX3/img/Errori.jpg)
 
-	\centering\includegraphics[width=1\textwidth,keepaspectratio]{assets/Errori.jpg}
-
-	\caption{Errori}
-
-	\label{fig:}
-
-\end{figure}
-
-
-\newpage
 
 ## Accesso remoto
 
-Grazie al framewrok di comunicazione e ai sewrvizi di connessione realizzati da [nabto](www.nabto.com), è possibile realizzare una connessione peer to peer con nX3 ovunque sia installato. Grazie all'aperture di un tunnel TCP sarà possibile connettersi a nX3 con l'Engineering di CODESYS.
+Grazie al framewrok di comunicazione e ai sewrvizi di connessione realizzati da [nabto](https://www.nabto.com), è possibile realizzare una connessione peer to peer con nX3 ovunque sia installato. Grazie all'aperture di un tunnel TCP sarà possibile connettersi a nX3 con l'Engineering di CODESYS.
 
 Una volta effettuata la registrazione del device al server nabto e ottenuti il **DeviceId** e la **Key** sarà possibile utilizzare il function block di seguito per effettuare la connessione. Non serve nessun'altra configurazione.
 
-\begin{figure}[htbp]
 
-	\centering\includegraphics[width=1\textwidth,keepaspectratio]{assets/nabto1.png}
-
-	\caption{Configure and enable the TCP tunnel for the remote connection}
-
-	\label{fig:}
-
-\end{figure}
-
+![nabto](/nX3/img/nabto1.png)
 
 
 Il tunnel TCP rimane attivo anche se non è presente la boot application di CODESYS. Questo consente di raggiungere e programmare nX3 anche in assenza di applicativo CODESYS.
 
 Qualora si volesse disabilitare la connessione è possibile utilizzare questo functon block.
 
-\begin{figure}[htbp]
-
-	\centering\includegraphics[width=1\textwidth,keepaspectratio]{assets/nabto2.png}
-
-	\caption{Disable the TCP tunnel}
-
-	\label{fig:}
-
-\end{figure}
-
+![nabto](/nX3/img/nabto2.png)
 
 
 ## Moduli I/O
@@ -246,35 +203,13 @@ Qualora si volesse disabilitare la connessione è possibile utilizzare questo fu
 Il controllore nX3 dispone di un bus locale che ne consente l'espansione con i moduli di I/O ProCard realizzati da UFG. Questi possono essere inseriti nel progetto selezionando il device nX3, attivando il menu di contesto (tasto destro del mouse). Appare la finestra di inserimento dispositivi dove sotto la voce Miscellaneous sono elencati i moduli supportati.
 
 
-
-\begin{figure}[htbp]
-
-	\centering\includegraphics[width=1\textwidth,keepaspectratio]{assets/AddDevice.jpg}
-
-	\caption{Aggiunta I/O locali}
-
-	\label{fig:}
-
-\end{figure}
-
-
+![local I/O](/nX3/img/AddDevice.jpg)
 
 
 Ciascun modulo, una volta inserito nel progetto, dispone di un proprio editor dove la sheet nX3CPU I/O mapping permette di assegnare il nome al punto I/O gestito dal modulo stesso secondo lo standard CODESYS.
 
+![local I/O](/nX3/img/IOMapping.jpg)
 
-
-\begin{figure}[htbp]
-
-	\centering\includegraphics[width=1\textwidth,keepaspectratio]{assets/IOMapping.jpg}
-
-	\caption{Mapping I/O locali}
-
-	\label{fig:}
-
-\end{figure}
-
-\newpage
 
 ## Dispositivi di memoria rimovibili.
 
