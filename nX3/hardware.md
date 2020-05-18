@@ -10,7 +10,7 @@
 |**+**		     	| power supply +24VDC        			|				|
 |**-**	         	| power supply 0VDC          			|				|
 |**PE**		     	| power supply ground connection		|				|
-|**-->**			| watchdog relè output					|   			|				
+|**&#9658**			| watchdog relè output					|   			|				
 |**-->**         	| watchdog relè output		  			|				|
 |**ETH0**			| ethernet for realtime					|       		|				
 |**ETH1**		    | ethernet 								|       		|				
