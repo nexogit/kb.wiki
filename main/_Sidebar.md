@@ -1,3 +1,5 @@
+![logo](main/logo.png)
+
 <img src="main/logo.png" width="15%"/>
 
 # Indice del sito
