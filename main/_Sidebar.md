@@ -15,7 +15,7 @@
 <details>
 <summary>Select</summary>
 
-Coming soon
+[nX3](https://github.com/nexogit/kb/wiki/nX3_ENG)
 
 </details>
 

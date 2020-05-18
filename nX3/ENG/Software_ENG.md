@@ -63,7 +63,7 @@ The library *nX3CpuSetup* contains some functions that allow you to configure bo
 ![CPUsetup](nX3/img/Funzioni.jpg)
 
 
-### Funzione SetEthIPAddress
+### SetEthIPAddress function
 
 The *SetEthIPAddress* function allows you to set the IP address and Subnet Mask for both Ethernet lines.
 
