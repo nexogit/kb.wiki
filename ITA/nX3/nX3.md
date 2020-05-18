@@ -1,7 +1,7 @@
 # Welcome to the nX3 knowledge base
 
 
-![nX3](nX3/img/NEXO_NX3A.jpg)
+![nX3](ITA/nX3/img/NEXO_NX3A.jpg)
 
 
 

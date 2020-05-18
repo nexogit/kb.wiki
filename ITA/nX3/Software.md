@@ -8,7 +8,7 @@ Un volta creato un progetto per nX3 è possibile, editando il nodo device e sele
 consentono di impostare alcuni funzionamenti del controllore.
 
 
-![parametri](nX3/img/ParametriNX3.jpg)
+![parametri](ITA/nX3/img/ParametriNX3.jpg)
 
 
 ### BusSpeed
@@ -32,7 +32,7 @@ costantemente il corretto funzionamento di hardware e software.
 Editando il nodo device e selezionando la sheet *nX3 CPU I/O Mapping* è possibile verificare che è mappata automaticamente una variabile ti tipo BOOL con nome Watchdog. Se lo si desidera in questa sheet è possibile cambiare nome alla varabile.
 
 
-![watchdog](nX3/img/Watchdog.jpg)
+![watchdog](ITA/nX3/img/Watchdog.jpg)
 
 
 Per attivare il watchdog è sufficiente aggiungere la seguente linea di codice nel task che si ritiene rilevante per l'esecuzione della propria automazione.
@@ -64,7 +64,7 @@ La linea **eth0** è quella con minor latenza e consente un jitter leggermente i
 
 La libreria *nX3CpuSetup* contiene alcune funzioni che permettono di configurare entrambe le linee Ethernet e il WiFi.
 
-![CPUsetup](nX3/img/Funzioni.jpg)
+![CPUsetup](ITA/nX3/img/Funzioni.jpg)
 
 
 ### Funzione SetEthIPAddress
@@ -72,7 +72,7 @@ La libreria *nX3CpuSetup* contiene alcune funzioni che permettono di configurare
 La funzione *SetEthIPAddress* permette di impostare l'indirizzo IP e la Subnet Mask per entrambe le linee Ethernet.
 
 
-![setIP](nX3/img/SetEthIPAddress.jpg)
+![setIP](ITA/nX3/img/SetEthIPAddress.jpg)
 
 
 Di seguito un esempio di codice che consente di impostare un indirizzo IP fisso e Subnet Mask alla linea **eth0**.
@@ -110,7 +110,7 @@ quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del pro
 La funzione SetWirelessNetwork permette di selezionare la rete WiFi cui ci si vuole connettere, la relativa password, l'indirizzo IP e la Subnet Mask.
 
 
-![wireless](nX3/img/SetWirelessNetwork.jpg)
+![wireless](ITA/nX3/img/SetWirelessNetwork.jpg)
 
 
 ```python
@@ -141,7 +141,7 @@ quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del pro
 
 La funzione *RemoveWirelessNetwork* consente di dissociare il dispositivo dalla rete WiFi precedentemente selezionata.
 
-![RemoveWireles](/nX3/img/RemoveWirelessNwtwork.jpg)
+![RemoveWireles](ITA/nX3/img/RemoveWirelessNwtwork.jpg)
 
 
 
@@ -163,7 +163,7 @@ Le funzioni restituiscono eventuali codici di errore appartenenti alla enumerazi
 
 
 
-![errori](nX3/img/Errori.jpg)
+![errori](ITA/nX3/img/Errori.jpg)
 
 
 ## Accesso remoto
@@ -188,12 +188,12 @@ Qualora si volesse disabilitare la connessione è possibile utilizzare questo fu
 Il controllore nX3 dispone di un bus locale che ne consente l'espansione con i moduli di I/O ProCard realizzati da UFG. Questi possono essere inseriti nel progetto selezionando il device nX3, attivando il menu di contesto (tasto destro del mouse). Appare la finestra di inserimento dispositivi dove sotto la voce Miscellaneous sono elencati i moduli supportati.
 
 
-![local I/O](nX3/img/AddDevice.jpg)
+![local I/O](ITA/nX3/img/AddDevice.jpg)
 
 
 Ciascun modulo, una volta inserito nel progetto, dispone di un proprio editor dove la sheet nX3CPU I/O mapping permette di assegnare il nome al punto I/O gestito dal modulo stesso secondo lo standard CODESYS.
 
-![local I/O](nX3/img/IOMapping.jpg)
+![local I/O](ITA/nX3/img/IOMapping.jpg)
 
 
 ## Dispositivi di memoria rimovibili.
