@@ -2,3 +2,5 @@
 
 
 Coming soon...
+
+![nXmicro+](../img/NXMICRO+.jpg)
