@@ -16,7 +16,7 @@
 [setEthIPAddress](https://github.com/nexogit/kb/wiki/Software_ENG#setethipaddress-function)<br>
 [SetWirelessNetwork](https://github.com/nexogit/kb/wiki/Software_ENG#setwirelessnetwork-function)<br>
 [RemoveWirelessNetwork](https://github.com/nexogit/kb/wiki/Software_ENG#removewirelessnetwork-function)<br>
-[Erro codes](https://github.com/nexogit/kb/wiki/Software_ENG#error-codes)<br>
+[Error codes](https://github.com/nexogit/kb/wiki/Software_ENG#error-codes)<br>
 [Remote access](https://github.com/nexogit/kb/wiki/Software_ENG#remote-access)<br>
 [I/O mmodules](https://github.com/nexogit/kb/wiki/Software_ENG#io-modules)<br>
 [Removalbel storage devices](https://github.com/nexogit/kb/wiki/Software_ENG#removable-storage-devices)

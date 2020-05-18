@@ -31,13 +31,13 @@ The multicolor front LED is positioned to the right of the microSD card and take
 
 
 
-|*colore del led*	|*significato*								|
+|*led color*		|*meaning*								|
 |:--------------	|------------:								|
-|**bianco**			| booting OS								|
-|**arancio**		| CODESYS application in stop mode or absent				|
-|**verde**			| CODESYS application in run mode				|
-|**rosso**			| CODESYS application in exception			|
-|**spento**			| power supply below 19 VDC					|
+|**white**			| booting OS								|
+|**orange**			| CODESYS application in stop mode or absent				|
+|**green**			| CODESYS application in run mode				|
+|**red**			| CODESYS application in exception			|
+|**off**			| power supply below 19 VDC					|
 
 
 ## Retentive memory
