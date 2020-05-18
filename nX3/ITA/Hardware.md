@@ -1,7 +1,7 @@
 ## Collegamenti
 
 
-![collegamenti](ITA/nX3/img/top_small.png)
+![collegamenti](nX3/img/top_small.png)
 
 
 
@@ -27,7 +27,7 @@ Per l'impostazione della interfaccia CAN1 (1-2) fare riferimento alla sezione [P
 
 Il led frontale multicolore è posizionato a destra della microSD card e assume un colore diverso a seconda degli stati del controllore. Nella tabella di seguito i possibili stati del controllore e relativa segnalazione.
 
-![led](ITA/nX3/img/led.png)
+![led](nX3/img/led.png)
 
 
 
