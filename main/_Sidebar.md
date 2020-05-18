@@ -1,7 +1,3 @@
-![logo](main/logo.png)
-
-<img src="main/logo.png" width="25%"/>
-
 # Indice del sito
 
 [nX3](https://github.com/nexogit/kb/wiki/nX3)
