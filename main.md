@@ -1,11 +1,3 @@
----
-layout: default
-title: nX3
-nav_order: 1
-has_children: true
-permalink: /docs/nx3
----
-
 # Generale
 
 nX3 è un controllore avanzato per automazione industriale programmabile con CODESYS. È stato pensato per soddisfare una vasta gamma di esigenze applicative, può essere utilizzato come semplice controllore logico o come motion controller avanzato grazie alla completa integrazione delle librerie di Softmotion, CNC e robotica di CODESYS.

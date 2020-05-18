@@ -1,19 +1,3 @@
----
-layout: default
-title: Hardware
-parent: main
-nav_order: 2
-parent: nX3
----
-
-## Table of contents
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
-***
-
 # Hardware
 
 ## Collegamenti
