@@ -12,23 +12,22 @@
 
 ### Software
 
-[Parametri nX3](https://github.com/nexogit/kb/wiki/software#parametri-nx3)
+[Parametri nX3](https://github.com/nexogit/kb/wiki/software#parametri-nx3)<br>
+[Bus speed](https://github.com/nexogit/kb/wiki/software#busspeed)
 
- [Bus speed](https://github.com/nexogit/kb/wiki/software#busspeed)
+[Enable Can1](https://github.com/nexogit/kb/wiki/software#enable-can1)
 
- [Enable Can1](https://github.com/nexogit/kb/wiki/software#enable-can1)
-
- [Enable RS485 line](https://github.com/nexogit/kb/wiki/software#enable-rs485-line)
+[Enable RS485 line](https://github.com/nexogit/kb/wiki/software#enable-rs485-line)
 
 [Watchdog](https://github.com/nexogit/kb/wiki/software#watchdog)
 
 [Linee ethernet](https://github.com/nexogit/kb/wiki/software#linee-ethernet)
 
-[Funzione setEthIPAddress](https://github.com/nexogit/kb/wiki/software#funzione-setethipaddress)
+[setEthIPAddress](https://github.com/nexogit/kb/wiki/software#funzione-setethipaddress)
 
-[Funzione SetWirelessNetwork](https://github.com/nexogit/kb/wiki/software#funzione-setwirelessnetwork)
+[SetWirelessNetwork](https://github.com/nexogit/kb/wiki/software#funzione-setwirelessnetwork)
 
-[Funzione RemoveWirelessNetwork](https://github.com/nexogit/kb/wiki/software#funzione-removewirelessnetwork)
+[RemoveWirelessNetwork](https://github.com/nexogit/kb/wiki/software#funzione-removewirelessnetwork)
 
 [Codici di errore](https://github.com/nexogit/kb/wiki/software#codici-di-errore)
 
