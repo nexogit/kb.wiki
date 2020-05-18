@@ -2,10 +2,6 @@
 
 [nX3](https://github.com/nexogit/kb/wiki/nX3)
 
-[nX3](nX3/ITA/nX3.md)
-
-[nX3](/nX3/ITA/nX3.md)
-
 
 [nXmicro+](https://github.com/nexogit/kb/wiki/nXmicro)
 
