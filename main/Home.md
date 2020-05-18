@@ -1,4 +1,4 @@
-<img src="main/logo.png" width="40%"/>
+<img src="main/logo.png" width="30%"/>
 
 
 ### Welcome to the nexo knowledge base
