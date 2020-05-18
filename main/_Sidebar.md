@@ -1,6 +1,6 @@
 ![logo](main/logo.png)
 
-<img src="main/logo.png" width="15%"/>
+<img src="main/logo.png" width="25%"/>
 
 # Indice del sito
 
