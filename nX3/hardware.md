@@ -1,6 +1,8 @@
 ## Collegamenti
 
-<div style="text-align:center"><img src="nX3/img/top_small.png" width="40%"/></div>
+
+![collegamenti](img/top.jpg)
+
 
 
 |*Simbolo*	 		|*Funzione* 							|*Alternativa*	|
