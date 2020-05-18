@@ -14,9 +14,9 @@
 |**ETH0**			| ethernet for realtime					|       		|				
 |**ETH1**		    | ethernet 								|       		|				
 |**CAN H**		    | CAN High (in CODESYS CAN0)			|      			|				
-|**CAN L**		    | CAN low  (in CODESYS CAN1)			|     			|				
-|**1**				| CAN High 								| RS485 +      	|
-|**2**		     	| CAN Low  								| RS485 -   	|
+|**CAN L**		    | CAN low  (in CODESYS CAN0)			|     			|				
+|**1**				| CAN High  (in CODESYS CAN1)			| RS485 +      	|
+|**2**		     	| CAN Low (in CODESYS CAN0)				| RS485 -   	|
 | **°**				| jumper for CAN termination resistor 	|				|
 
 
