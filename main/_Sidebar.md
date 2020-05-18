@@ -1,14 +1,22 @@
 # Indice del sito
 
-
+### Italiano
 <details>
-<H3><summary><a>Italiano</a> </summary></H3>
+<summary>Seleziona</summary>
 
 [nX3](https://github.com/nexogit/kb/wiki/nX3)<br>
 [nXmicro+](https://github.com/nexogit/kb/wiki/nXmicro)
 
 </details>
 
+***
+
+### English
+<details>
+<summary>Select</summary>
+
+
+</details>
 
 
 ### Risorse esterne
