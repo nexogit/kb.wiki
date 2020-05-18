@@ -3,4 +3,4 @@
 
 Coming soon...
 
-![nXmicro+](../img/NXMICRO+.jpg)
+![nXmicro+](nXmicro+/img/NXMICRO+.jpg)
