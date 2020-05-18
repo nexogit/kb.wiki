@@ -2,7 +2,7 @@
 
 
 <details>
-<summary> <a> Italiano </a> </summary>
+<summary> <a> <H3>Italiano</H3> </a> </summary>
 
 [nX3](https://github.com/nexogit/kb/wiki/nX3)<br>
 [nXmicro+](https://github.com/nexogit/kb/wiki/nXmicro)
