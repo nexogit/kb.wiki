@@ -1,5 +1,7 @@
 # Indice
 
+[Home](https://github.com/nexogit/kb/wiki)
+
 ### Hardware
 
 [Collegamenti](https://github.com/nexogit/kb/wiki/hardware#collegamenti)

@@ -1,0 +1,9 @@
+# Indice
+
+[nX3](https://github.com/nexogit/kb/wiki/nX3)
+
+[nXmicro+](https://github.com/nexogit/kb/wiki/nXmicro)
+
+
+### Risorse esterne
+[CODESYS online help](https://help.codesys.com)
