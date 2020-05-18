@@ -4,4 +4,4 @@
 
 [Watchdog](https://github.com/nexogit/kb/wiki/software#watchdog)
 
-:toc
+:toc:
