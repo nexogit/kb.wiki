@@ -1,0 +1,216 @@
+# Funzioni software specifiche
+
+
+## Parametri nX3
+
+Un volta creato un progetto per nX3 è possibile, editando il nodo device e selezionando la sheet
+*nX3 CPU Parameters*, visualizzare e modificare alcuni parametri che
+consentono di impostare alcuni funzionamenti del controllore.
+
+
+![parametri](nX3/img/ParametriNX3.jpg)
+
+
+### BusSpeed
+
+Consente di impostare la velocità del bus di comunicazione con i moduli di I/O locali. E' impostato per default al valore massimo di 8Mhz. Non dovrebbe mai
+essere modificato.
+
+### Enable Can1
+
+Abilita il funzionamento della seconda linea CAN (CAN1 in CODESYS). In condizioni di default il connettore superiore a due pin identificato con 1 e 2 (vd. [Collegamenti](https://github.com/nexogit/kb/wiki/hardware#collegamenti)) non è utilizzato, mettendo TRUE in questo parametro il connettore è connesso alla seconda linea CAN (CAN1 in CODESYS).
+
+### Enable RS485 line
+
+Abilita il funzionamento della linea RS485. In condizioni di default il connettore superiore a due pin identificato con 1 e 2 (vd. [Collegamenti](https://github.com/nexogit/kb/wiki/hardware#collegamenti)) non è utilizzato, mettendo TRUE in questo parametro il connettore è connesso alla RS485. Questa impostazione non ha effetto nel caso in cui sia abilitata la precendente.
+
+## Watchdog
+
+Il modulo nX3 dispone di un Watchdog connesso ad un rele statico le cui connessioni sono disponibili sul connettore di alimentazione e che permette di verificare
+costantemente il corretto funzionamento di hardware e software.
+
+Editando il nodo device e selezionando la sheet *nX3 CPU I/O Mapping* è possibile verificare che è mappata automaticamente una variabile ti tipo BOOL con nome Watchdog. Se lo si desidera in questa sheet è possibile cambiare nome alla varabile.
+
+
+![watchdog](ITA/nX3/img/Watchdog.jpg)
+
+
+Per attivare il watchdog è sufficiente aggiungere la seguente linea di codice nel task che si ritiene rilevante per l'esecuzione della propria automazione.
+
+```python
+WATCHDOG := TRUE;
+```
+
+Se in seguito ad un guasto o un errore nel software dell'applicazione la linea contenente il codice non è più eseguita il rele di watchdog si apre.
+
+
+
+## Linee Ethernet
+
+Il modulo dispone di due linee Ethernet: *eth0* e *eth1*. È inoltre supportato la connessione WiFi inserendo un adattatore USB esterno nella porta USB Host disponibile.
+
+Attualmente è supportato il modello USB LM816 di LM Tecnologies.
+
+La linea ***eth0*** è impostata per default con questi valori:
+
+**IP=192.168.2.100, mask=255.255.255.0**
+
+La linea *eth1* è impostata per default con questi valori:
+
+**IP=192.168.3.100, mask=255.255.255.0**
+
+Le linee ethernet sono entrambe utilizzabili sia con l'ambiente di sviluppo CODESYS per la programmazione e il debug delle applicazioni sia come etherCAT master.
+La linea **eth0** è quella con minor latenza e consente un jitter leggermente inferiore rispetto alla *eth1*, ne è pertanto consigliato l'utilizzo per la connessione etherCAT ini particolare quando si sviluppano applicazioni di Motion Control, CNC e robotica.
+
+La libreria *nX3CpuSetup* contiene alcune funzioni che permettono di configurare entrambe le linee Ethernet e il WiFi.
+
+![CPUsetup](ITA/nX3/img/Funzioni.jpg)
+
+
+### Funzione SetEthIPAddress
+
+La funzione *SetEthIPAddress* permette di impostare l'indirizzo IP e la Subnet Mask per entrambe le linee Ethernet.
+
+
+![setIP](ITA/nX3/img/SetEthIPAddress.jpg)
+
+
+Di seguito un esempio di codice che consente di impostare un indirizzo IP fisso e Subnet Mask alla linea **eth0**.
+
+```python
+VAR
+Error: nX3.ERROR;
+END_VAR
+Error := nX3.SetEthIPaddress( 0, 192, 168, 10, 123, 255, 255, 255, 255);
+```
+
+Di seguito un esempio di codice che consente di impostare un indirizzo IP fisso e Subnet Mask alla linea *eth1*.
+```python
+VAR
+Error: nX3.ERROR;
+END_VAR
+Error := nX3.SetEthIPaddress( 1, 192, 168, 20, 123, 255, 255, 255, 255);
+```
+
+Qualora si desideri impostare la linea con indirizzo assegnato tramite DHCP è possibile utilizzare questo esempio di codice.
+
+```python
+VAR
+Error: nX3.ERROR;
+END_VAR
+Error := nX3.SetEthIPaddress( 0, 0, 0, 0, 0, 0, 0, 0, 0 );
+```
+
+**Attenzione**
+La funzione impiega qualche secondo per effettuare la configurazione, è opportuno chiamarla da un task con priorità più bassa di
+quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del programma principale.
+
+### Funzione SetWirelessNetwork
+
+La funzione SetWirelessNetwork permette di selezionare la rete WiFi cui ci si vuole connettere, la relativa password, l'indirizzo IP e la Subnet Mask.
+
+
+![wireless](ITA/nX3/img/SetWirelessNetwork.jpg)
+
+
+```python
+VAR
+Error: nX3.ERROR;
+END_VAR
+Error := nX3. SetWirelessNetwork ( 'NomeReteWIFI', 'PasswordWiFI',192, 168, 10, 123, 255, 255, 255, 255 );
+```
+
+
+Qualora si desideri impostare la linea con indirizzo assegnato tramite DHCP è possibile utilizzare questo esempio di codice.
+
+```python
+
+VAR
+Error: nX3.ERROR;
+END_VAR
+Error := nX3. SetWirelessNetwork ( 'NomeReteWIFI', 'PasswordWiFI',0, 0, 0, 0, 0, 0, 0, 0 );
+```
+
+**Attenzione**
+La funzione impiega qualche secondo per effettuare la configurazione, è opportuno chiamarla da un task con priorità più bassa di
+quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del programma principale.
+
+
+
+### Funzione RemoveWirelessNetwork
+
+La funzione *RemoveWirelessNetwork* consente di dissociare il dispositivo dalla rete WiFi precedentemente selezionata.
+
+![RemoveWireles](ITA/nX3/img/RemoveWirelessNwtwork.jpg)
+
+
+
+
+
+```python
+Error: nX3.ERROR;
+END_VAR
+Error := nX3.RemoveWirelessNetwork ( 'NomeReteWIFI' );
+```
+
+**Attenzione**
+La funzione impiega qualche secondo per effettuare la configurazione, è opportuno chiamarla da un task con priorità più bassa di
+quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del programma principale.
+
+## Codici di errore.
+
+Le funzioni restituiscono eventuali codici di errore appartenenti alla enumerazione ERROR contenuta nella libreria stessa.
+
+
+
+![errori](ITA/nX3/img/Errori.jpg)
+
+
+## Accesso remoto
+
+Grazie al framewrok di comunicazione e ai sewrvizi di connessione realizzati da [nabto](https://www.nabto.com), è possibile realizzare una connessione peer to peer con nX3 ovunque sia installato. Grazie all'aperture di un tunnel TCP sarà possibile connettersi a nX3 con l'Engineering di CODESYS.
+
+Una volta effettuata la registrazione del device al server nabto e ottenuti il **DeviceId** e la **Key** sarà possibile utilizzare il function block di seguito per effettuare la connessione. Non serve nessun'altra configurazione.
+
+
+![nabto](nX3/img/nabto1.png)
+
+
+Il tunnel TCP rimane attivo anche se non è presente la boot application di CODESYS. Questo consente di raggiungere e programmare nX3 anche in assenza di applicativo CODESYS.
+
+Qualora si volesse disabilitare la connessione è possibile utilizzare questo functon block.
+
+![nabto](nX3/img/nabto2.png)
+
+
+## Moduli I/O
+
+Il controllore nX3 dispone di un bus locale che ne consente l'espansione con i moduli di I/O ProCard realizzati da UFG. Questi possono essere inseriti nel progetto selezionando il device nX3, attivando il menu di contesto (tasto destro del mouse). Appare la finestra di inserimento dispositivi dove sotto la voce Miscellaneous sono elencati i moduli supportati.
+
+
+![local I/O](ITA/nX3/img/AddDevice.jpg)
+
+
+Ciascun modulo, una volta inserito nel progetto, dispone di un proprio editor dove la sheet nX3CPU I/O mapping permette di assegnare il nome al punto I/O gestito dal modulo stesso secondo lo standard CODESYS.
+
+![local I/O](ITA/nX3/img/IOMapping.jpg)
+
+
+## Dispositivi di memoria rimovibili.
+
+nX3 permette di inserire sul frontale una scheda micro SD e una memoria USB.
+
+Tramite le funzioni standard di CODESYS per l'accesso ai file è possibile leggere e scrivere file contenuti in questi dispositivi.
+
+Per accedere al directory principale della scheda miscro SD è necessario utilizzare il percorso `/media/mmcblk1p1/`.
+
+Per accedere al directory principale della memoria USB è necessario utilizzare il percorso `/media/sda1/`.
+
+<!--
+# Storico revisioni
+
+
+| data 		| versione 	| descrizione 		| autore 			|
+|:-----		|:---------	|:------------		|:-------			|
+| 2018/10/4 | 1.0		| Prima versione	| Davide Gallesi	|
+-->
