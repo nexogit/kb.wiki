@@ -8,7 +8,7 @@ Un volta creato un progetto per nX3 è possibile, editando il nodo device e sele
 consentono di impostare alcuni funzionamenti del controllore.
 
 
-<div style="text-align:center"><img src="nx3/img/ParametrinX3.jpg" /></div>
+<div style="text-align:center"><img src="nX3/img/ParametrinX3.jpg" /></div>
 
 
 **BusSpeed**
@@ -32,7 +32,7 @@ costantemente il corretto funzionamento di hardware e software.
 Editando il nodo device e selezionando la sheet *nX3 CPU I/O Mapping* è possibile verificare che è mappata automaticamente una variabile ti tipo BOOL con nome Watchdog. Se lo si desidera in questa sheet è possibile cambiare nome alla varabile.
 
 
-<div style="text-align:center"><img src="nx3/img/Watchdog.jpg" /></div>
+<div style="text-align:center"><img src="nX3/img/Watchdog.jpg" /></div>
 
 
 Per attivare il watchdog è sufficiente aggiungere la seguente linea di codice nel task che si ritiene rilevante per l'esecuzione della propria automazione.
@@ -45,7 +45,7 @@ Se in seguito ad un guasto o un errore nel software dell'applicazione la linea c
 
 ## Linee Ethernet
 
-Il modulo dispone di due linee Ethernet: ***eth0*** e *eth1*. È inoltre supportato la connessione WiFi inserendo un adattatore USB esterno nella porta USB Host disponibile.
+Il modulo dispone di due linee Ethernet: *eth0* e *eth1*. È inoltre supportato la connessione WiFi inserendo un adattatore USB esterno nella porta USB Host disponibile.
 
 Attualmente è supportato il modello USB LM816 di LM Tecnologies.
 
@@ -89,7 +89,7 @@ Di seguito un esempio di codice che consente di impostare un indirizzo IP fisso 
 ```python
 VAR
 Error: nX3.ERROR;
-END\_VAR
+END_VAR
 Error := nX3.SetEthIPaddress( 0, 192, 168, 10, 123, 255, 255, 255, 255);
 ```
 
@@ -97,7 +97,7 @@ Di seguito un esempio di codice che consente di impostare un indirizzo IP fisso 
 ```python
 VAR
 Error: nX3.ERROR;
-END\_VAR
+END_VAR
 Error := nX3.SetEthIPaddress( 1, 192, 168, 20, 123, 255, 255, 255, 255);
 ```
 
@@ -106,7 +106,7 @@ Qualora si desideri impostare la linea con indirizzo assegnato tramite DHCP è p
 ```python
 VAR
 Error: nX3.ERROR;
-END\_VAR
+END_VAR
 Error := nX3.SetEthIPaddress( 0, 0, 0, 0, 0, 0, 0, 0, 0 );
 ```
 
@@ -282,15 +282,9 @@ nX3 permette di inserire sul frontale una scheda micro SD e una memoria USB.
 
 Tramite le funzioni standard di CODESYS per l'accesso ai file è possibile leggere e scrivere file contenuti in questi dispositivi.
 
-Per accedere al directory principale della scheda miscro SD è necessario utilizzare il percorso:
-\begin{lstlisting}
-/media/mmcblk1p1/
-\end{lstlisting}
+Per accedere al directory principale della scheda miscro SD è necessario utilizzare il percorso `/media/mmcblk1p1/`.
 
-Per accedere al directory principale della memoria USB è necessario utilizzare il percorso:
-\begin{lstlisting}
-/media/sda1/
-\end{lstlisting}
+Per accedere al directory principale della memoria USB è necessario utilizzare il percorso `/media/sda1/`.
 
 <!--
 # Storico revisioni
