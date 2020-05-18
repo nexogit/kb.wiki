@@ -64,12 +64,8 @@ La linea **eth0** è quella con minor latenza e consente un jitter leggermente i
 
 La libreria *nX3CpuSetup* contiene alcune funzioni che permettono di configurare entrambe le linee Ethernet e il WiFi.
 
-\begin{figure}[htbp]
-\includegraphics[width=1\textwidth,keepaspectratio]{assets/Funzioni.jpg}
-\caption{Funzioni networking}
-\end{figure}
+![CPUsetup](nX3/img/Funzioni.jpg)
 
-\newpage
 
 ### Funzione SetEthIPAddress
 
@@ -109,9 +105,6 @@ Error := nX3.SetEthIPaddress( 0, 0, 0, 0, 0, 0, 0, 0, 0 );
 La funzione impiega qualche secondo per effettuare la configurazione, è opportuno chiamarla da un task con priorità più bassa di
 quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del programma principale.
 
-\newpage
-
-
 ### Funzione SetWirelessNetwork
 
 La funzione SetWirelessNetwork permette di selezionare la rete WiFi cui ci si vuole connettere, la relativa password, l'indirizzo IP e la Subnet Mask.
@@ -142,7 +135,6 @@ Error := nX3. SetWirelessNetwork ( 'NomeReteWIFI', 'PasswordWiFI',0, 0, 0, 0, 0,
 La funzione impiega qualche secondo per effettuare la configurazione, è opportuno chiamarla da un task con priorità più bassa di
 quello utilizzato per l'automazione in modo da non bloccare l'esecuzione del programma principale.
 
-\newpage
 
 
 ### Funzione RemoveWirelessNetwork
