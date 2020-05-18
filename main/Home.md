@@ -1,4 +1,4 @@
-[!logo](main/logo.png)
+![logo](main/logo.png)
 
 ### Welcome to the nexo knowledge base
 
