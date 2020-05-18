@@ -1,1 +1,1 @@
-<div style="text-align:right"><img src="main/logo.png" width="10%"/> © 2020</div>
+© 2020 <img src="main/logo.png" width="10%"/>
