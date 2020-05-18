@@ -10,8 +10,7 @@
 |**+**		     	| power supply +24VDC        			|				|
 |**-**	         	| power supply 0VDC          			|				|
 |**PE**		     	| power supply ground connection		|				|
-|&#10142;			| watchdog relè output					|   			|				
-|&#10142;         	| watchdog relè output		  			|				|
+|**&#8595; &#8595;**| watchdog relè output					|   			|				
 |**ETH0**			| ethernet for realtime					|       		|				
 |**ETH1**		    | ethernet 								|       		|				
 |**CAN H**		    | CAN High (in CODESYS CAN0)			|      			|				
