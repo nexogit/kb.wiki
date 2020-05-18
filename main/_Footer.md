@@ -1,1 +1,1 @@
-© 2020 <img src="main/logo.png" width="10%"/>
+© 2020 neXo SrL
