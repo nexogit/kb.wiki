@@ -18,11 +18,11 @@ essere modificato.
 
 **Enable Can1**
 
-Abilita il funzionamento della seconda linea CAN (CAN1 in CODESYS). In condizioni di default il connettore superiore a due pin identificato con 1 e 2 (vd. [Collegamenti][Collegamenti]) non è utilizzato, mettendo TRUE in questo parametro il connettore è connesso alla seconda linea CAN (CAN1 in CODESYS).
+Abilita il funzionamento della seconda linea CAN (CAN1 in CODESYS). In condizioni di default il connettore superiore a due pin identificato con 1 e 2 (vd. [Collegamenti](https://github.com/nexogit/kb/wiki/hardware#collegamenti)) non è utilizzato, mettendo TRUE in questo parametro il connettore è connesso alla seconda linea CAN (CAN1 in CODESYS).
 
 **Enable RS485 line**
 
-Abilita il funzionamento della linea RS485. In condizioni di default il connettore superiore a due pin identificato con 1 e 2 (vd. [Collegamenti][Collegamenti]) non è utilizzato, mettendo TRUE in questo parametro il connettore è connesso alla RS485. Questa impostazione non ha effetto nel caso in cui sia abilitata la precendente.
+Abilita il funzionamento della linea RS485. In condizioni di default il connettore superiore a due pin identificato con 1 e 2 (vd. [Collegamenti](https://github.com/nexogit/kb/wiki/hardware#collegamenti)) non è utilizzato, mettendo TRUE in questo parametro il connettore è connesso alla RS485. Questa impostazione non ha effetto nel caso in cui sia abilitata la precendente.
 
 ## Watchdog
 
