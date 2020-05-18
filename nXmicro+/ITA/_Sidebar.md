@@ -1,4 +1,4 @@
-# nXmicro+ - Indice
+# Indice
 
 [Home](https://github.com/nexogit/kb/wiki)
 
