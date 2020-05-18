@@ -21,7 +21,7 @@
 | **°**				| jumper for CAN termination resistor 	|				|
 
 
-Per l'impostazione della interfaccia CAN1 (1-2) fare riferimento al capitolo [Parametri nX3][Parametri nX3]
+Per l'impostazione della interfaccia CAN1 (1-2) fare riferimento alla sezione [Parametri nX3](https://github.com/nexogit/kb/wiki/software#parametri-nx3)
 
 
 ## Led frontale
