@@ -14,22 +14,21 @@
 |**-->**         	| watchdog relè output		  			|				|
 |**ETH0**			| ethernet for realtime					|       		|				
 |**ETH1**		    | ethernet 								|       		|				
-|**CAN H** [^1]	    | CAN High (in CODESYS CAN0)			|      			|				
-|**CAN L**		    | CAN low  								|     			|				
-|**1** [^2]			| CAN High 								| RS485 +      	|
+|**CAN H**		    | CAN High (in CODESYS CAN0)			|      			|				
+|**CAN L**		    | CAN low  (in CODESYS CAN1)			|     			|				
+|**1**				| CAN High 								| RS485 +      	|
 |**2**		     	| CAN Low  								| RS485 -   	|
 | **°**				| jumper for CAN termination resistor 	|				|
 
 
-[^1]: In CODESYS corrisponde all'interfaccia CAN0
-[^2]: In CODESYS corrisponde all'interfaccia CAN1 vedi impostazioni al capitolo [Parametri nX3][Parametri nX3]
+Per l'impostazione della interfaccia CAN1 (1-2) fare riferimento al capitolo [Parametri nX3][Parametri nX3]
 
 
 ## Led frontale
 
 Il led frontale multicolore è posizionato a destra della microSD card e assume un colore diverso a seconda degli stati del controllore. Nella tabella di seguito i possibili stati del controllore e relativa segnalazione.
 
-<div style="text-align:center"><img src="nX3/img/led.png" width="50%"/></div>
+![led](nX3/img/led.png)
 
 
 
