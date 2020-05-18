@@ -1,7 +1,7 @@
 ## Collegamenti
 
 
-![collegamenti](img/top.jpg)
+![collegamenti](nX3/img/top.jpg)
 
 
 
