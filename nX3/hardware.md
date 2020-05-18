@@ -27,7 +27,7 @@
 
 Il led frontale multicolore è posizionato a destra della microSD card e assume un colore diverso a seconda degli stati del controllore. Nella tabella di seguito i possibili stati del controllore e relativa segnalazione.
 
-<div style="text-align:center"><img src="nX3/../img/led.png" width="50%"/></div>
+<div style="text-align:center"><img src="nX3/img/led.png" width="50%"/></div>
 
 
 
